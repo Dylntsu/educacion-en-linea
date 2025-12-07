@@ -1,0 +1,150 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Fondo del navegador (simula el "escritorio") */
+    background-color: #f0f0f0; 
+    color: #333;
+}
+
+/* --- Encabezado (Banner con Flexbox) --- */
+header {
+    /* Color de fondo oscuro como en la imagen del banner */
+    background-color: #2c3e50; 
+    color: white;
+    /* Activa la alineación en fila */
+    display: flex; 
+    /* Alinea imagen y texto verticalmente al centro */
+    align-items: center; 
+    /* Espacio interno para el banner */
+    padding: 30px 50px; 
+    /* Alineación de texto por defecto para los elementos internos */
+    text-align: left; 
+}
+
+/* Estilos para la imagen del banner */
+header img {
+    /* Tamaño reducido para que quepa a la izquierda */
+    max-width: 150px; 
+    height: auto; 
+    display: block; 
+    margin: 0; 
+}
+
+/* Contenedor del Título y Subtítulo */
+.header-text {
+    /* Espacio a la izquierda de la imagen */
+    margin-left: 30px; 
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3em;
+    line-height: 1; /* Para que el texto se vea compacto */
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 1.1em;
+}
+
+/* --- Contenedor Principal (El "Documento" Blanco) --- */
+main {
+    /* Centra el bloque de contenido y le da un ancho fijo */
+    max-width: 800px; 
+    margin: 40px auto; 
+    /* El fondo blanco para simular el documento */
+    background: white; 
+    padding: 40px;
+    /* Sombra para que "flote" sobre el fondo gris */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1); 
+    border-radius: 4px;
+}
+
+/* --- Estilos para SECCIONES DE CONTENIDO (Objetivo y Misión) --- */
+
+/* Contenedor principal para cada sección (Objetivo y Misión) */
+.tema-bloque {
+    /* Centramos el texto y los elementos que no son de bloque */
+    text-align: center; 
+    margin-bottom: 40px;    
+}
+
+/* Estilo de los títulos de sección */
+h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db; 
+    padding-bottom: 8px;
+    margin-top: 0; 
+    
+    /* Para que el H2 se centre con el párrafo justificado */
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 90%; 
+}
+
+/* Estilo de los párrafos de contenido */
+.tema-bloque p {
+    line-height: 1.7;
+    font-size: 1em;
+    text-align: justify; /* Justificamos el texto para mejor lectura */
+    max-width: 90%; /* Limita el ancho del párrafo */
+    margin: 15px auto; /* Centra el párrafo */
+}
+
+/* Estilo para las imágenes alusivas (Grandes y Centradas) */
+.imagen-tema {
+    /* Tamaño más grande, como pediste */
+    max-width: 280px;       
+    height: auto;
+    
+    /* Hacemos que la imagen se comporte como un bloque para centrarla */
+    display: block; 
+    margin: 20px auto 10px auto; 
+    
+    border-radius: 8px;     
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+/* --- Estilo específico para el PDF Embebido --- */
+.pdf-container {
+    margin-top: 40px;
+}
+
+iframe {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 15px;
+    width: 100%;
+    height: 600px; 
+}
+
+/* --- Pie de Página --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.8em;
+}
+
+/* --- MEDIA QUERIES (Responsividad para Móviles/Pantallas Pequeñas) --- */
+@media (max-width: 700px) {
+    header {
+        /* En pantallas pequeñas, apila el banner */
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 20px;
+    }
+    .header-text {
+        margin-left: 0;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+    main {
+        padding: 20px;
+        margin: 20px auto;
+    }
+}
